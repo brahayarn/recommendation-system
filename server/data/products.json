@@ -1,0 +1,12 @@
+[
+  { "id": "p1", "name": "Ноутбук Lenovo IdeaPad", "category": "Електроніка", "price": 18999 },
+  { "id": "p2", "name": "Навушники Sony WH-1000XM5", "category": "Електроніка", "price": 8499 },
+  { "id": "p3", "name": "Механічна клавіатура Keychron K2", "category": "Периферія", "price": 3299 },
+  { "id": "p4", "name": "Монітор LG 27\" 4K", "category": "Електроніка", "price": 12500 },
+  { "id": "p5", "name": "Мишка Logitech MX Master 3", "category": "Периферія", "price": 2899 },
+  { "id": "p6", "name": "Веб-камера Logitech C920", "category": "Периферія", "price": 2199 },
+  { "id": "p7", "name": "SSD Samsung 1TB", "category": "Комплектуючі", "price": 2799 },
+  { "id": "p8", "name": "Оперативна пам'ять DDR5 32GB", "category": "Комплектуючі", "price": 4599 },
+  { "id": "p9", "name": "USB-хаб Anker 7-в-1", "category": "Периферія", "price": 1299 },
+  { "id": "p10", "name": "Планшет iPad Air", "category": "Електроніка", "price": 22999 }
+]

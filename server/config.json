@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "appName": "Система рекомендації товарів",
+  "port": 5001,
+  "dataPath": "./data/purchases.json",
+  "productsPath": "./data/products.json",
+  "logPath": "./logs/app.log",
+  "topN": 5,
+  "kNeighbors": 3,
+  "theme": "light",
+  "language": "uk"
+}

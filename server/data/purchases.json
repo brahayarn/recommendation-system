@@ -1,0 +1,18 @@
+{
+  "users": [
+    { "id": "u1", "name": "Олексій Коваль" },
+    { "id": "u2", "name": "Марія Шевченко" },
+    { "id": "u3", "name": "Іван Петренко" }
+  ],
+  "ratings": [
+    { "userId": "u1", "productId": "p1", "rating": 5 },
+    { "userId": "u1", "productId": "p2", "rating": 4 },
+    { "userId": "u1", "productId": "p3", "rating": 3 },
+    { "userId": "u2", "productId": "p1", "rating": 4 },
+    { "userId": "u2", "productId": "p4", "rating": 5 },
+    { "userId": "u2", "productId": "p5", "rating": 4 },
+    { "userId": "u3", "productId": "p2", "rating": 5 },
+    { "userId": "u3", "productId": "p3", "rating": 4 },
+    { "userId": "u3", "productId": "p7", "rating": 3 }
+  ]
+}

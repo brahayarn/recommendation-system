@@ -17,6 +17,17 @@ app.use(express.json());
 fs.ensureDirSync(path.resolve(__dirname, './logs'));
 fs.ensureDirSync(path.resolve(__dirname, './data'));
 
+const dataPath = path.resolve(__dirname, './data/purchases.json');
+const productsPath = path.resolve(__dirname, './data/products.json');
+if (!fs.existsSync(dataPath)) {
+  fs.writeJsonSync(dataPath, { users: [], ratings: [] }, { spaces: 2 });
+  logger.info('Створено порожній файл purchases.json');
+}
+if (!fs.existsSync(productsPath)) {
+  fs.writeJsonSync(productsPath, [], { spaces: 2 });
+  logger.info('Створено порожній файл products.json');
+}
+
 app.use('/api/purchases', purchasesRouter);
 app.use('/api/recommend', recommendRouter);
 app.use('/api/report', reportRouter);

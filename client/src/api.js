@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API = axios.create({ baseURL: 'http://localhost:5001/api' });
+const API = axios.create({ baseURL: '/api' });
 
 export const getPurchases = () => API.get('/purchases');
 export const getProducts = () => API.get('/purchases/products');

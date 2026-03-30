@@ -13,6 +13,7 @@
 
 - React 19 + Chart.js (фронтенд)
 - Node.js + Express 5 (бекенд)
+- Jest (unit-тести)
 - winston (логи)
 - JSON файли (зберігання даних)
 
@@ -30,3 +31,22 @@ cd client && npm install && npm start
 
 Налаштування (порт, K, TopN тощо) — `server/config.json`.
 Логи — `server/logs/app.log`.
+
+## Тести
+
+```bash
+# Unit-тести алгоритму CF (Jest, 13 тестів):
+cd server && npm test
+
+# Компонентні тести React:
+cd client && npm test
+```
+
+## Виправлені дефекти (task2)
+
+| Bug ID | Опис | Файл |
+|--------|------|------|
+| BUG-001 | Хибний boilerplate-тест завжди завершувався невдачею | `client/src/App.test.js` |
+| BUG-002 | Захардкоджений `http://localhost:5001/api` унеможливлював деплой | `client/src/api.js` |
+| BUG-003 | Сервер падав із ENOENT якщо файли даних були відсутні | `server/index.js` |
+| BUG-004 | Параметри `k=0` та `topN=-1` приймалися без валідації | `server/routes/recommend.js` |

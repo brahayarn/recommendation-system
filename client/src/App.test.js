@@ -13,6 +13,6 @@ test('renders main app heading', () => {
 
 test('renders navigation tabs', () => {
   render(<App />);
-  expect(screen.getByText(/дані/i)).toBeInTheDocument();
-  expect(screen.getByText(/рекомендації/i)).toBeInTheDocument();
+  expect(screen.getByRole('button', { name: /дані/i })).toBeInTheDocument();
+  expect(screen.getByRole('button', { name: /рекомендації/i })).toBeInTheDocument();
 });

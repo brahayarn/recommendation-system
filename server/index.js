@@ -8,6 +8,7 @@ const logger = require('./services/logger');
 const purchasesRouter = require('./routes/purchases');
 const recommendRouter = require('./routes/recommend');
 const reportRouter = require('./routes/report');
+const dataRouter = require('./routes/data');
 
 const app = express();
 
@@ -31,6 +32,7 @@ if (!fs.existsSync(productsPath)) {
 app.use('/api/purchases', purchasesRouter);
 app.use('/api/recommend', recommendRouter);
 app.use('/api/report', reportRouter);
+app.use('/api/data', dataRouter);
 
 app.get('/api/config', (req, res) => {
   res.json({

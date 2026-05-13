@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.2.0",
   "appName": "Система рекомендації товарів",
   "port": 5001,
   "dataPath": "./data/purchases.json",
